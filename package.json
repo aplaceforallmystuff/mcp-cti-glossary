@@ -55,7 +55,7 @@
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.26.0",
     "adm-zip": "^0.6.0",
-    "better-sqlite3": "^13.2.0",
+    "better-sqlite3": "^12.11.1",
     "cheerio": "^1.2.0",
     "env-paths": "^3.0.0",
     "fast-xml-parser": "^5.7.3",
