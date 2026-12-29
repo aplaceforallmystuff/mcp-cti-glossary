@@ -4,6 +4,8 @@ Bugs, PRs, and new source adapters all welcome.
 
 ## Getting Started
 
+Use Node.js 22.12.0 or later.
+
 ```bash
 git clone https://github.com/aplaceforallmystuff/mcp-cti-glossary.git
 cd mcp-cti-glossary
@@ -79,7 +81,7 @@ Then register in `src/tools/index.ts`. The wiring in `src/index.ts` is automatic
 2. Run the full gate locally: `npm run build && npm run typecheck && npm test`.
 3. If you added a new source, run `npm run ingest` and confirm the term count is reasonable.
 4. Push your branch and open a PR. Describe the change, the source (if applicable), and any licensing concerns.
-5. CI runs the same gates on Node 18, 20, and 22.
+5. CI runs the same gates on Node.js 22.12.0, 22.x, 24.x, and 26.x.
 
 ## Licensing of Source Data
 
